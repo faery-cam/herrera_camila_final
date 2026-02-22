@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 
 export default defineConfig(({ mode }) => ({
-  //pasa el dato de segun q comando ejecutes (run dev /run build)
+  //pasa el dato de segun q comando ejecutes (run build /run dev)
   base: mode === 'production' ? '/herrera_camila_final/' : '/',
 
   plugins: [
