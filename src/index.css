@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
+/*VARIABLES CSS*/
 :root {
-    /*variables css*/
     /*PALETA DE COLORES*/
     --color-1: #980B5D;
     --color-2: #FF4AAE;
@@ -13,6 +13,11 @@
     /*FONTS*/
     --font-primary: 'Orbitron', sans-serif;
     --font-secondary: 'VT323', monospace;
+
+    /*BREAKING POINTS*/
+    --container-sm: 640px;
+    --container-md: 768px;
+    --container-lg: 1024px;
 }
 
 /*estilos globales del proyecto*/
@@ -52,6 +57,17 @@
     }
 }
 
-.vt323 {/*Clase de segundo font para agregar de manera específica*/
-    font-family: var(--font-secondary);
+/*clases principales reutilizables*/
+@layer components {
+    .second-font {
+        /*Clase de segundo font para agregar de manera específica*/
+        font-family: var(--font-secondary);
+    }
+
+    /*mx:margin; px:padding => x:left+right ///// x-1=0.25rem*/
+    .container-base {
+        @apply w-full max-w[var(--container-sm)] mx-auto px-4;
+        @apply md:max-w[var(--container-md)] md:px-8;
+        @apply lg:max-w[var(--container-lg)];
+    }
 }

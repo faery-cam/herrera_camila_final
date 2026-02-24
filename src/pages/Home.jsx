@@ -2,12 +2,15 @@ import { useEffect } from "react"
 
 export default function Home() {
 
+    //título de la pagina en pestaña del navegador
     useEffect(() => {
-        document.title = "";
+        document.title = "Hope's Peak Archive";
     }, []);
 
     return {
-        
+
+
+
 
         /*
 
@@ -33,10 +36,7 @@ En 2021 se publicó una colección para Nintendo Switch que incluyó un nuevo sp
 
 "En un mundo donde la esperanza y la desesperación se enfrentan constantemente, Danganronpa desafía al jugador a descubrir la verdad detrás de cada caso… incluso cuando esa verdad puede ser más devastadora que la mentira.""
 
-
         */
-
-
     }
 }
 
