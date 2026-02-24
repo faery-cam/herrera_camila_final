@@ -1,8 +1,13 @@
 import { useEffect } from "react"
 
-export default function () {
+export default function Franchise() {
 
-    return {
+    return (
+
+        <>
+        
+        
+        </>
 
         /*
       La Franquicia
@@ -142,24 +147,8 @@ En encuestas de Famitsu, la franquicia fue votada entre las mejores aventuras de
 Más allá de los premios, la serie tuvo un impacto significativo dentro del género Visual Novel. Al combinar narrativa, mecánicas activas de debate y minijuegos durante los juicios, logró diferenciarse de otras novelas visuales más tradicionales.
 El éxito internacional de la franquicia contribuyó a ampliar la visibilidad del género fuera de Japón, especialmente en Norteamérica, donde fue comparada con otras series narrativas reconocidas. Su mezcla de misterio, estética estilizada y mecánicas interactivas ayudó a consolidarla como una de las franquicias más influyentes dentro del ámbito de las aventuras narrativas contemporáneas.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
         */
 
 
-    }
-
+    )
 }

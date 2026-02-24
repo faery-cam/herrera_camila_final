@@ -14,10 +14,6 @@
     --font-primary: 'Orbitron', sans-serif;
     --font-secondary: 'VT323', monospace;
 
-    /*BREAKING POINTS*/
-    --container-sm: 640px;
-    --container-md: 768px;
-    --container-lg: 1024px;
 }
 
 /*estilos globales del proyecto*/
@@ -66,8 +62,8 @@
 
     /*mx:margin; px:padding => x:left+right ///// x-1=0.25rem*/
     .container-base {
-        @apply w-full max-w[var(--container-sm)] mx-auto px-4;
-        @apply md:max-w[var(--container-md)] md:px-8;
-        @apply lg:max-w[var(--container-lg)];
+        @apply w-full max-w-screen-sm mx-auto px-4;
+        @apply md:max-w-screen-md md:px-8;
+        @apply lg:max-w-screen-lg;
     }
 }
