@@ -1,11 +1,18 @@
-import { useEffect } from "react"
+import { useEffect } from "react";
 
 export default function () {
 
+    //título de la pagina en pestaña del navegador
     useEffect(() => {
         document.title = "";
     }, []);
-    return {
+
+    return (
+
+        <>
+
+        </>
+
 
         /*
         
@@ -66,6 +73,5 @@ Danganronpa 2x2 (proyecto/aniversario)
         
         */
 
-    }
-
+    )
 }

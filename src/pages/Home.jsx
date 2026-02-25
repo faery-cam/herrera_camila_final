@@ -1,4 +1,4 @@
-import { useEffect } from "react"
+import { useEffect } from "react";
 
 export default function Home() {
 
@@ -21,6 +21,7 @@ export default function Home() {
             <p> Navegá por los expedientes, explorá los casos y descubrí cómo comenzó el juego asesino más emblemático de las novelas visuales modernas.</p>
 
             <p> =======BOTONES PARA RECORRER EL SITIO=========</p>
+
             <p>Danganronpa (ダンガンロンパ) es una franquicia japonesa de novelas visuales creada por Kazutaka Kodaka y publicada por Spike Chunsoft desde 2010.</p>
             <p>La serie combina misterio, juicios interactivos y narrativa psicológica, consolidándose como una de las propuestas más influyentes dentro del género.
             </p>

@@ -1,36 +1,48 @@
-import { useEffect } from "react"
+import { useEffect } from "react";
 
 export default function () {
 
+    //título de la pagina en pestaña del navegador
     useEffect(() => {
-        document.title = "";
+        document.title = "Juegos de Danganronpa";
     }, []);
-    return {
+
+    return (
+
+        <>
+            <h2>Videojuegos de la franquicia</h2>
+
+            <p>La franquicia Danganronpa cuenta con títulos principales, spin-offs y proyectos derivados que expanden su universo narrativo y experimental en distintos géneros.</p>
+
+            <h3>Serie principal:</h3>
+            <ul>
+                <li>Danganronpa: Trigger Happy Havoc (2010)</li>
+                <li>Danganronpa 2: Goodbye Despair (2012)</li>
+                <li>Danganronpa V3: Killing Harmony (2017)</li>
+            </ul>
+
+            <h3>Spin-offs:</h3>
+            <ul>
+                <li>Danganronpa S: Ultimate Summer Camp (2021)</li>
+                <li>Danganronpa 2x2 (2026)</li>
+            </ul>
+
+            <h3>Otros:</h3>
+
+            <ul>
+                <li>Alter Ego (2012)</li>
+                <li>Danganronpa: Monokuma Strikes Back (2012)</li>
+                <li>Danganronpa Another Episode: Ultra Despair Girls (2014)</li>
+                <li>Danganronpa: Unlimited Battle (2015)</li>
+                <li>Cyber Danganronpa VR: The Class Trial (2016)</li>
+                <li>Kirigiri Sou (2016)</li>
+            </ul>
+
+
+        </>
 
         /*
-Videojuegos de la franquicia
-
-La franquicia Danganronpa cuenta con títulos principales, spin-offs y proyectos derivados que expanden su universo narrativo y experimental en distintos géneros.
-
-        Video game(s)	
-        Main series:
-        Danganronpa: Trigger Happy Havoc (2010)
-        Danganronpa 2: Goodbye Despair (2012)
-        Danganronpa V3: Killing Harmony (2017)
-        Spin-offs:
-        Danganronpa S: Ultimate Summer Camp (2021)
-        Danganronpa 2x2 (2026)
-        otros:
-        Alter Ego (2012)
-        Danganronpa: Monokuma Strikes Back (2012)
-        Danganronpa Another Episode: Ultra Despair Girls (2014)
-        Danganronpa: Unlimited Battle (2015)
-        Cyber Danganronpa VR: The Class Trial (2016)
-        Kirigiri Sou (2016)
-        
-        
         FICHAS TÉCNICAS
-
 
 TRIGGER HAPPY HAVOC
 Kanji: ダンガンロンパ 希望の学園と絶望の高校生
@@ -150,6 +162,6 @@ Platform(s): PC
         
         */
 
-    }
+    )
 
 }

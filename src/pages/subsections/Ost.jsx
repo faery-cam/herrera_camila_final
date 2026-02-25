@@ -1,14 +1,16 @@
-import { useEffect } from "react"
+import { useEffect } from "react";
 
-export default function () {
+export default function Ost() {
 
+    //título de la pagina en pestaña del navegador
     useEffect(() => {
-        document.title = "";
+        document.title = "OST";
     }, []);
-    return {
 
+    return (
+        <>
 
-
-    }
+        </>
+    )
 
 }
