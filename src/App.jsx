@@ -10,6 +10,7 @@ import Contact from './pages/Contact.jsx';
 import AboutUs from './pages/AboutUs.jsx';
 import Gallery from './pages/Gallery.jsx';
 import Ost from './pages/subsections/Ost.jsx'
+import Timeline from './pages/subsections/Timeline.jsx';
 
 export default function App() {
 
@@ -19,6 +20,7 @@ export default function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/franquicia" element={<Franchise />} />
+          <Route path="/franquicia/timeline" element={<Timeline />} />
           <Route path='/spike-chunsoft' element={<SpikeChunsoft />} />
           <Route path='/danganronpa-games' element={<DanganGames />} />
           <Route path='/contacto' element={<Contact />} />

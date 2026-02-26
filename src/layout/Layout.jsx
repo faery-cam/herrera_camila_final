@@ -7,12 +7,12 @@ export default function Layout() {
 
         <>
             <Header />
-            
+
             <main className="container-base">
                 <Outlet />
             </main>
 
-            <Footer/>
+            <Footer />
         </>
     )
 }

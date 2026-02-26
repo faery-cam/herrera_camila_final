@@ -1,32 +1,57 @@
 import { Link } from "react-router-dom"
-import { useState } from "react"
-
+import { useState, useEffect } from "react"
+import navLinks from "../data/navLinks";
 
 export default function NavBar({ isOpen, close }) {
 
-    const [isPageOpen, setPageOpen] = useState(false);
+    const [openSections, setOpenSections] = useState({});
+
+    const toggleSection = (label) => {
+        setOpenSections(prev => ({
+            ...prev,
+            [label]: !prev[label]
+        }))
+    }
+
+    useEffect(() => {
+        if (!isOpen) {
+            setOpenSections({})
+        }
+    }, [isOpen]);
 
     return (
         <>
-            <nav>
-                <div>
-                    <button onClick={close}>X</button>
+            <nav className={`${isOpen ? "open" : ""}`}>
+                <button onClick={close}>X</button>
 
-                    <Link to='/' onClick={close}>Home</Link>
-                    <div>
-                        <button onClick={() => setPageOpen(prev => !prev)}>{isPageOpen ? '-' : '+'}</button>
-                        <Link to='/galeria'>Galería</Link>
+                {navLinks.map((page) => {
 
-                        {isPageOpen && (
-                            <Link to='/ost' onClick={close}>OST</Link>
-                        )}
+                    const hasChildren = page.children?.length > 0;
+                    const isExpanded = openSections[page.label];
 
-                    </div>
-                    <Link to='/contacto' onClick={close}>Contacto</Link>
+                    return (
 
-                </div>
+                        <div key={page.label}>
+                            <Link to={page.path} onClick={close}>
+                                {page.label}
+                            </Link>
+                            {hasChildren && (
+                                <button onClick={() => toggleSection(page.label)}>{isExpanded ? '-' : '+'}</button>
+                            )}
 
-            </nav>
+                            {hasChildren && isExpanded && (
+                                <div>
+                                    {page.children.map(child => (
+                                        <Link key={child.path} to={child.path} onClick={close}>
+                                            {child.label}
+                                        </Link>
+                                    ))}
+                                </div>
+                            )}
+                        </div>
+                    )
+                })}
+            </nav >
         </>
     )
 }

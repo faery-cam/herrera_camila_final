@@ -14,7 +14,7 @@ export default function useNav() {
         } else {
             document.body.style.overflow = "";
         }
-    },[isOpen]);
+    }, [isOpen]);
 
     return { isOpen, toggle, close, open }
 }

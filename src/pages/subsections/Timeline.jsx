@@ -1,10 +1,10 @@
 import { useEffect } from "react";
 
-export default function () {
+export default function Timeline() {
 
     //título de la pagina en pestaña del navegador
     useEffect(() => {
-        document.title = "";
+        document.title = "Línea de tiempo";
     }, []);
 
     return (

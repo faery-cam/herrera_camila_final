@@ -12,11 +12,11 @@ export default function Header() {
 
                     <h1>Hope's Peak Archive</h1>
 
-                    <button onClick={toggle}></button>
+                    <button onClick={toggle}>=</button>
                 </div>
 
             </header>
-            
+
             <NavBar isOpen={isOpen} close={close} />
         </>
     )
