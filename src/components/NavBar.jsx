@@ -32,8 +32,8 @@ export default function NavBar({ isOpen, close }) {
                     <div className="panel second-font" onClick={(e) => e.stopPropagation()}>
 
                         <div className="relative">
-                            <button onClick={close} className="fixed right-4 top-2.5">
-                                <X size={26} />
+                            <button onClick={close} className="fixed right-3.5 top-4.5">
+                                <X size={28} />
                             </button>
 
                             <div className="mt-5 ml-3">

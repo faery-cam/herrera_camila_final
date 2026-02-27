@@ -18,7 +18,7 @@ export default function Home() {
             <h2> Bienvenido al archivo digital de la Academia Kibougamine.</h2>
             <p>Aquí se conservan los registros oficiales de la franquicia Danganronpa: sus juegos, adaptaciones, cronología y el legado de la esperanza y la desesperación.</p>
 
-            <p> Navegá por los expedientes, explorá los casos y descubrí cómo comenzó el juego asesino más emblemático de las novelas visuales modernas.</p>
+            <p> Navegá por los expedientes, explorá los casos y descubrí cómo comenzó el juego más emblemático de las novelas visuales modernas.</p>
 
             <p> =======BOTONES PARA RECORRER EL SITIO=========</p>
 

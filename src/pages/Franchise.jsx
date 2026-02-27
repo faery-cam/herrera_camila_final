@@ -22,7 +22,7 @@ export default function Franchise() {
 
             <p>En Danganronpa: Trigger Happy Havoc, el jugador controla a Makoto Naegi, un estudiante de Hope's Peak Academy obligado a participar en el juego de asesinatos junto a sus compañeros.</p>
 
-            <p>Cada capítulo se divide en dos grandes fases:</p>
+            <h4>Cada capítulo se divide en dos grandes fases:</h4>
 
             <p>Vida Escolar y Class Trial (Juicio de Clase)</p>
 
@@ -33,7 +33,7 @@ export default function Franchise() {
             <p>Al examinar ciertos objetos se obtienen Monocoins (moneda dentro del juego), que pueden intercambiarse por regalos en la máquina Monomono Machine. Durante los segmentos de Tiempo Libre, el jugador puede fortalecer vínculos con otros estudiantes, desbloqueando habilidades que facilitan el desarrollo de los juicios.
                 Una vez que ocurre un asesinato y se descubre un cuerpo, el juego entra en la fase de investigación. Tras reunir todas las pruebas — llamadas Truth Bullets (Balas de la Verdad) — se activa el Class Trial, donde los estudiantes deben debatir para descubrir al culpable.</p>
 
-            <h3>Class Trial</h3>
+            <h4>Class Trial</h4>
 
             <p>En el juicio, los estudiantes debaten para descubrir al culpable. La mecánica central es el Nonstop Debate (Debate continuo), donde el jugador debe detectar contradicciones en los argumentos y “disparar” la Truth Bullet correcta sobre las frases erróneas.
                 El juicio incluye además distintos minijuegos:</p>

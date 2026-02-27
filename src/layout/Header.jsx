@@ -9,11 +9,11 @@ export default function Header() {
     return (
         <>
             <header className="header">
-                <div className="relative flex items-center justify-center">
+                <div className="relative flex items-center justify-between px-4 py-2">
 
                     <h1>Hope's Peak Archive</h1>
 
-                    <button className="absolute right-4" onClick={toggle}>
+                    <button onClick={toggle}>
                         <Menu size={24}/>
                     </button>
                 </div>
