@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom"
 import { useState, useEffect } from "react"
+import { X, ChevronDown } from "lucide-react";
 import navLinks from "../data/navLinks";
 
 export default function NavBar({ isOpen, close }) {
@@ -24,40 +25,55 @@ export default function NavBar({ isOpen, close }) {
 
     return (
         <>
-            <nav className={`${isOpen ? "open" : ""}`}>
-                <button onClick={close}>X</button>
+            <nav className={`nav ${isOpen ? "open" : ""}`}>
 
-                {/*recorre cada página y la crea dentro del navegador */}
-                {navLinks.map((page) => {
+                <div className="overlay" onClick={close} >
 
-                    const hasChildren = page.children?.length > 0; {/*revisa si la pág actual tiene hijos/subsecciones */ }
-                    const isExpanded = openSections[page.label]; {/*tiene guardado un bool, con esto desp cambiamos el caracter para abrir/cerrar sección */ }
+                    <div className="panel second-font" onClick={(e) => e.stopPropagation()}>
 
-                    return (
+                        <div className="relative">
+                            <button onClick={close} className="fixed right-4 top-2.5">
+                                <X size={26} />
+                            </button>
 
-                        <div key={page.label}>
-                            <Link to={page.path} onClick={close}>
-                                {page.label}
-                            </Link>
+                            <div className="mt-5 ml-3">
 
-                            {/*recorre subpáginas (si tiene) y crea un botón para abrir/cerrar */}
-                            {hasChildren && (
-                                <button onClick={() => toggleSection(page.label)}>{isExpanded ? '-' : '+'}</button>
-                            )}
+                                {/*recorre cada página y la crea dentro del navegador */}
+                                {navLinks.map((page) => {
 
-                            {/*si se abre la sección muestra las subpáginas*/}
-                            {hasChildren && isExpanded && (
-                                <div>
-                                    {page.children.map(child => (
-                                        <Link key={child.path} to={child.path} onClick={close}>
-                                            {child.label}
-                                        </Link>
-                                    ))}
-                                </div>
-                            )}
+                                    const hasChildren = page.children?.length > 0; {/*revisa si la pág actual tiene hijos/subsecciones */ }
+                                    const isExpanded = openSections[page.label]; {/*tiene guardado un bool, con esto desp cambiamos el caracter para abrir/cerrar sección */ }
+
+                                    return (
+
+                                        <div key={page.label} >
+                                            <div className="flex items-center my-1.5">
+                                                <Link to={page.path} onClick={close}>
+                                                    {page.label}
+                                                </Link>
+
+                                                {/*recorre subpáginas (si tiene) y crea un botón para abrir/cerrar */}
+                                                {hasChildren && (
+                                                    <button className={`nav-arrow-button ${isExpanded ? "-rotate-180" : ""}`} onClick={() => toggleSection(page.label)}><ChevronDown size={16}/></button>
+                                                )}
+                                            </div>
+                                            {/*si se abre la sección muestra las subpáginas*/}
+                                            {hasChildren && isExpanded && (
+                                                <div className="ml-4 flex flex-col gap-1">
+                                                    {page.children.map(child => (
+                                                        <Link key={child.path} to={child.path} onClick={close}>
+                                                            {child.label}
+                                                        </Link>
+                                                    ))}
+                                                </div>
+                                            )}
+                                        </div>
+                                    )
+                                })}
+                            </div>
                         </div>
-                    )
-                })}
+                    </div>
+                </div>
             </nav >
         </>
     )

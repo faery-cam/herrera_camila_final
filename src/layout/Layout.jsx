@@ -8,7 +8,7 @@ export default function Layout() {
         <>
             <Header />
 
-            <main className="container-base">
+            <main className="container-base pt-16"> {/*padding para compensar el espacio q ocupa el header */}
                 <Outlet />
             </main>
 

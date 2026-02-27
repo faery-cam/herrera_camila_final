@@ -2,7 +2,7 @@
 
 /*VARIABLES CSS*/
 :root {
-    /*PALETA DE COLORES*/
+    /*=====PALETA DE COLORES=====*/
     --color-1: #980B5D;
     --color-2: #FF4AAE;
     --color-3: #FFE1F2;
@@ -10,7 +10,7 @@
     --color-5: #FDFDFD;
     --color-6: #10AD10;
 
-    /*FONTS*/
+    /*==========FONTS==========*/
     --font-primary: 'Orbitron', sans-serif;
     --font-secondary: 'VT323', monospace;
 
@@ -53,10 +53,11 @@
     }
 }
 
-/*clases principales reutilizables*/
+/*clases principales por bloques*/
 @layer components {
+
+    /*Clase de segundo font para agregar de manera específica*/
     .second-font {
-        /*Clase de segundo font para agregar de manera específica*/
         font-family: var(--font-secondary);
     }
 
@@ -66,4 +67,39 @@
         @apply md:max-w-screen-md md:px-8;
         @apply lg:max-w-screen-lg;
     }
+
+    /*================= HEADER + NAV =================*/
+    .header {
+        @apply fixed top-0 left-0 w-full h-16
+    }
+
+    .nav {
+        @apply fixed inset-0 pointer-events-none
+    }
+
+    .nav.open {
+        @apply pointer-events-auto
+    }
+
+    .nav .overlay {
+        @apply absolute inset-0 bg-black/50 opacity-0 transition-opacity duration-300
+    }
+
+    .nav.open .overlay {
+        @apply opacity-100
+    }
+
+    .nav .panel {
+        @apply absolute top-0 right-0 h-full w-72 lg:max-w-105 bg-white text-[20px] translate-x-full transition-transform duration-300 
+    }
+
+    nav.open .panel {
+        @apply translate-x-0
+    }
+
+    .nav-arrow-button{
+        @apply px-2 pt-1 transition-transform duration-250 ease-in-out
+    }
+    /*================================================*/
+
 }
